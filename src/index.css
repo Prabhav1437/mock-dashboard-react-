@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Orbitron", sans-serif;
+  background: black;
+  color: white;
+  display: flex;
+}
+
+#meteor-shower {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+.app {
+  display: flex;
+  width: 100%;
+}
+
+.sidebar {
+  width: 250px;
+  background: rgba(20, 20, 60, 0.8);
+  padding: 20px;
+  border-right: 2px solid #00eaff;
+}
+
+.sidebar label {
+  display: block;
+  margin: 10px 0 5px;
+}
+
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+header {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 20px;
+}
+
+.stats-card {
+  background: rgba(0, 0, 50, 0.7);
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  width: 30%;
+  box-shadow: 0 0 10px #00eaff;
+}
+
+.card {
+  background: rgba(20, 20, 60, 0.7);
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px #00eaff;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 8px;
+  border-bottom: 1px solid #444;
+  text-align: center;
+}
+
+.alert {
+  background: rgba(255, 0, 0, 0.2);
+  border: 1px solid red;
+}
